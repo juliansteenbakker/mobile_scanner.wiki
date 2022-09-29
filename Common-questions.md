@@ -1,0 +1,1 @@
+Common questions about mobile_scanner
